@@ -77,3 +77,5 @@ return total + averageCalculator(student);
 
 const classAverage = totalAverage / students.length;
 console.log("CLASS AVERAGE ", classAverage.toFixed(2));
+
+console.log("==this is the end===");
